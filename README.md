@@ -20,6 +20,7 @@
 ### 怎么装 & 怎么用？
 
 - **安装**：直接在 DSH 插件市场搜索 `dsh-glmlike` 点击安装；
+- **npm 安装**：`npm install dsh-glmlike`；
 - 或者把本页面的 GitHub 链接（`https://github.com/jj55582498-ship-it/dsh-glmlike`）直接发给你的 DSH Agent，跟它说“帮我装一下这个插件”，它自己就会装好。
 - **用法**：新建会话时在模式列表里选 **雷霆大思考**，随便问一个是非题，然后看它如何在 yes 和 no 之间反复横跳。
 
