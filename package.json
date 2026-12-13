@@ -1,6 +1,6 @@
 {
   "name": "dsh-glmlike",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "雷霆大思考模式：无论问题多简单，都把 AI 推理时的纠结、反问与过度解读全部输出在正文里。",
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
@@ -27,7 +27,8 @@
     }
   },
   "engines": {
-    "node": ">=22.16.0"
+    "node": ">=22.16.0",
+    "dsh": ">=0.2.2-rc.3 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0"
   },
   "repository": {
     "type": "git",
